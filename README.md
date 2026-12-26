@@ -88,7 +88,7 @@ These are the four repositories I keep at the top of my professional storefront:
 | Project | Description | Status |
 |---------|-------------|--------|
 | [**Mitchells-fruit-limited**](https://github.com/najahaja/Mitchells-fruit-limited) | AI voice agent platform built with FastAPI, React, Neon PostgreSQL, and Retell AI | ✅ Complete |
-| [**YoungDevInterns-ReactJS-Portfolio**](https://github.com/najahaja/YoungDevInterns-ReactJS-Portfolio) | Modern portfolio website built with React and Tailwind CSS | ✅ Complete |
+| [**My Portfolio**](https://github.com/najahaja/YoungDevInterns-ReactJS-Portfolio) | Modern portfolio website built with React and Tailwind CSS | ✅ Complete |
 | [**addCartApp**](https://github.com/najahaja/addCartApp) | Responsive shopping cart app for e-commerce workflows | ✅ Complete |
 | [**Todo-List**](https://github.com/najahaja/Todo-List) | Task management app with filtering and persistence | ✅ Complete |
 | [**FAQs**](https://github.com/najahaja/FAQs) | Interactive FAQ app | ✅ Complete |
